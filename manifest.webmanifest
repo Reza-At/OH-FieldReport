@@ -1,1 +1,1 @@
-{"name": "OH FieldReport", "short_name": "OH FieldReport", "start_url": "./", "display": "standalone", "background_color": "#eef3f6", "theme_color": "#12334a", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable"}]}
+{"name":"OH FieldReport","short_name":"OH FieldReport","start_url":"./","scope":"./","display":"standalone","theme_color":"#12384d","background_color":"#eef4f6","icons":[{"src":"icon.svg","sizes":"any","type":"image/svg+xml"}]}
